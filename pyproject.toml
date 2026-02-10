@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "robocasa"
+version = "0.2.0"
+description = "RoboCasa: Large-Scale Simulation of Household Tasks for Generalist Robots"
+requires-python = ">=3"
+authors = [
+    {name = "Soroush Nasiriany", email = "soroush@cs.utexas.edu"},
+]
+dependencies = [
+    "numpy>=1.23.3,<2",
+    "numba>=0.56.4",
+    "scipy>=1.2.3",
+    "mujoco>=3.2.6,<4",
+    "pygame",
+    "Pillow",
+    "opencv-python",
+    "pyyaml",
+    "pynput",
+    "tqdm",
+    "termcolor",
+    "imageio",
+    "h5py",
+    "lxml",
+    "hidapi",
+]
+
+[tool.setuptools.packages.find]
+include = ["robocasa*"]
